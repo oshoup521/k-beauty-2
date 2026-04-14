@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Prevent horizontal overflow at every breakpoint */
+body {
+  overflow-x: hidden;
+}
+
+/* Smooth scroll for anchor links (native, not Lenis — Lenis handles the
+   desktop scroll feel; this covers in-page anchor jumps on mobile) */
+html {
+  scroll-behavior: smooth;
+}
